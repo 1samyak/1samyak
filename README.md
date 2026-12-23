@@ -1,65 +1,48 @@
-
 <div align="center">
 
-  # ______Samyak Jain______
+# Samyak Jain
 
-**Building at the intersection of finance, data, and software.**
+**Part trader. Part developer.**
 
-Roorkee, India · Founder · Developer · Equity Research
+Founder of [EQ T](https://eq-t.com) · Building at the intersection of finance, data and software.
 
-[S-J](https://s-j.tech) · [SARETY](https://sarety.com) · [EQ T](https://eq-t.com) · [LinkedIn](https://www.linkedin.com/in/1sj)
+[Website](https://s-j.tech) · [LinkedIn](https://www.linkedin.com/in/1sj) · [SARETY](https://sarety.com)
 
 </div>
 
 ---
 
-### About
+### What I'm building
 
-I'm a Data Science Student at IIT Madras, third-year B.Tech student at Quantum University.
+**[EQ T](https://eq-t.com)** — an AI-native workspace for Indian traders and investors.
 
-I work across two closely related interests: understanding businesses through financial research, and building software that makes complex information easier to work with.
+- **Investing:** financial statement intelligence, filing-grounded research, valuation and forensic analysis.
+- **Trading:** strategy development, backtesting, transaction-cost modelling and risk management.
+- **AI & data:** retrieval-augmented generation (RAG), financial data engineering, source verification and model evaluation.
 
-Currently, I'm building **EQ-T**, an equity research platform under **SARETY**, while exploring machine learning, data engineering, and practical AI systems.
+My mission is to give every trader and investor the tools to work toward consistent profitability.
 
-### What I'm working on
+### Engineering interests
 
-| Area | Focus |
-| --- | --- |
-| **EQ-T** | Research workflows, company filings, financial analysis, valuation, and forensic accounting checks |
-| **SARETY** | Building a broader collection of financial tools |
-| **Machine Learning** | Applied ML, feature engineering, model evaluation |
+| Domain | Focus |
+| :--- | :--- |
+| Applied AI | RAG, LLM evaluation, evidence-grounded answers |
+| Quantitative finance | Research, systematic strategies, backtesting and risk |
+| Data engineering | Financial data ingestion, normalization and validation |
+| Full-stack development | Python, TypeScript, React, APIs and cloud infrastructure |
 
 ### Selected work
 
-- **[EQ-T](https://eq-t.com)** — Building an equity intelligence platform to make institutional-style research workflows more accessible.
-- **[SARETY](https://sarety.com)** — A financial technology venture focused on research and decision-support tools.
-- **[Hospital Management System](https://github.com/1samyak/HMS-public)** — A software project exploring application design and backend workflows.
-
-### Tools I use
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,flask,fastapi,postgres,sqlite,redis,js,ts,react,nextjs,git,github,linux&perline=7" alt="Technology stack" />
-</p>
-
-**Also exploring:** Machine Learning · NLP · RAG · Financial modelling · Data analysis
-
-### GitHub
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=1samyak&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" alt="GitHub statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=1samyak&layout=compact&hide_border=true&theme=transparent" alt="Most used languages" />
-</div>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=1samyak&hide_border=true&theme=transparent" alt="GitHub contribution streak" />
-</div>
+- [EQ T](https://eq-t.com) — financial intelligence and trading research.
+- [SARETY](https://sarety.com) — building financial technology products.
+- [Hospital Management System](https://github.com/1samyak/HMS-public) — application design and backend workflows.
 
 ---
 
 <div align="center">
 
-*Interested in thoughtful products, good research, and useful software.*
+**Research with evidence. Trade with discipline.**
 
-**जाँच-परख कर निवेश कर।**
+[Join the EQ T waitlist](https://eq-t.com)
 
 </div>
