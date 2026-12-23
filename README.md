@@ -1,41 +1,112 @@
 <div align="center">
 
-# Samyak Jain
+<img src="assets/profile-hero.svg" width="100%" alt="Samyak Jain. Part trader. Part developer. Founder at EQ T." />
 
-**Part trader. Part developer.**
+<br />
 
-Founder of [EQ T](https://eq-t.com) · Building at the intersection of finance, data and software.
-
-[Website](https://s-j.tech) · [LinkedIn](https://www.linkedin.com/in/1sj) · [SARETY](https://sarety.com)
+[**Portfolio**](https://s-j.tech) &nbsp; / &nbsp; [**LinkedIn**](https://www.linkedin.com/in/1sj) &nbsp; / &nbsp; [**EQ T**](https://eq-t.com) &nbsp; / &nbsp; [**SARETY**](https://sarety.com)
 
 </div>
 
 ---
 
-### What I'm building
+## The work
 
-**[EQ T](https://eq-t.com)** — an AI-native workspace for Indian traders and investors.
+I build at the intersection of **markets, data and software**. I'm interested in the work behind an investment thesis, the evidence behind a model, and the engineering that makes both reproducible.
 
-- **Investing:** financial statement intelligence, filing-grounded research, valuation and forensic analysis.
-- **Trading:** strategy development, backtesting, transaction-cost modelling and risk management.
-- **AI & data:** retrieval-augmented generation (RAG), financial data engineering, source verification and model evaluation.
+### Building EQ T
 
-My mission is to give every trader and investor the tools to work toward consistent profitability.
+[**EQ T**](https://eq-t.com) is an AI-native workspace being built for Indian traders and investors. My mission is to give every trader and investor the tools to work toward consistent profitability.
 
-### Engineering interests
+| INVEST | TRADE | INTELLIGENCE |
+| :--- | :--- | :--- |
+| Understand businesses through filings, cash flows and valuation. | Test trading ideas against historical evidence, costs and risk. | Design research systems with verifiable sources and reproducible calculations. |
 
-| Domain | Focus |
-| :--- | :--- |
-| Applied AI | RAG, LLM evaluation, evidence-grounded answers |
-| Quantitative finance | Research, systematic strategies, backtesting and risk |
-| Data engineering | Financial data ingestion, normalization and validation |
-| Full-stack development | Python, TypeScript, React, APIs and cloud infrastructure |
+[Explore EQ T and join the waitlist ↗](https://eq-t.com)
 
-### Selected work
+---
 
-- [EQ T](https://eq-t.com) — financial intelligence and trading research.
-- [SARETY](https://sarety.com) — building financial technology products.
-- [Hospital Management System](https://github.com/1samyak/HMS-public) — application design and backend workflows.
+## Open source
+
+Independent developer utilities, published under the MIT license with runnable examples and unit tests. Separate from EQ T's product code.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### [CSV Join Audit ↗](https://github.com/1samyak/csv-join-audit)
+
+Catch accidental data explosions before joining datasets. Estimates output size, checks key cardinality and generates an offline HTML diagnostic report.
+
+`Python` · `Data engineering`
+
+</td>
+<td width="50%" valign="top">
+
+### [Walkforward Split ↗](https://github.com/1samyak/walkforward-split)
+
+Inspect time-series splits against actual label and feature availability, with a visual timeline that exposes known timing violations.
+
+`Python` · `Machine learning`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [CSV Contract Checker ↗](https://github.com/1samyak/csv-contract-checker)
+
+Validate datasets against explicit JSON contracts before an analysis or training run.
+
+`Python` · `Data quality`
+
+</td>
+<td width="50%" valign="top">
+
+### [Population Drift ↗](https://github.com/1samyak/population-drift)
+
+Compare reference and current datasets with transparent distribution-shift diagnostics.
+
+`Python` · `Model evaluation`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [Online Statistics ↗](https://github.com/1samyak/online-statistics)
+
+Compute mergeable streaming means and variances without retaining the entire dataset.
+
+`Python` · `Algorithms`
+
+</td>
+<td width="50%" valign="top">
+
+### [File Hash Manifest ↗](https://github.com/1samyak/file-hash-manifest)
+
+Create and verify file-integrity manifests without a server or cloud service.
+
+`Python` · `Developer tools`
+
+</td>
+</tr>
+</table>
+
+[Browse all public repositories ↗](https://github.com/1samyak?tab=repositories)
+
+---
+
+## Engineering stack
+
+**Research & ML**  
+`Python` · `RAG` · `Machine learning` · `Statistical analysis`
+
+**Product engineering**  
+`React` · `TypeScript` · `FastAPI` · `SQL` · `Cloudflare` · `Git`
+
+**Principles**  
+Validate assumptions. Make calculations reproducible. Show evidence. Measure risk.
 
 ---
 
@@ -43,6 +114,6 @@ My mission is to give every trader and investor the tools to work toward consist
 
 **Research with evidence. Trade with discipline.**
 
-[Join the EQ T waitlist](https://eq-t.com)
+[Get in touch on LinkedIn](https://www.linkedin.com/in/1sj)
 
 </div>
