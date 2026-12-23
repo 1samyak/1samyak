@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="390" viewBox="0 0 1280 390" role="img" aria-labelledby="title desc">
+<title id="title">Samyak Jain — Part trader. Part developer.</title>
+<desc id="desc">Founder at EQ T. Building at the intersection of markets, data and software.</desc>
+<defs>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#69a78b" stroke-opacity=".13" stroke-width="1"/></pattern>
+  <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0b2b20"/><stop offset="1" stop-color="#103a2c"/></linearGradient>
+</defs>
+<rect width="1280" height="390" rx="24" fill="url(#panel)"/>
+<rect x="820" y="0" width="460" height="390" rx="24" fill="url(#grid)"/>
+<path d="M820 32V358" stroke="#b9e0c9" stroke-opacity=".21"/>
+<g font-family="Arial, Helvetica, sans-serif">
+ <rect x="56" y="44" width="11" height="11" rx="2" fill="#a5e4ac"/>
+ <text x="80" y="54" font-size="17" font-weight="700" letter-spacing="3.5" fill="#d2f0dc">S J / PORTFOLIO</text>
+ <text x="52" y="156" font-size="88" font-weight="700" letter-spacing="-4" fill="#fff">Samyak Jain.</text>
+ <text x="56" y="219" font-size="38" font-weight="700" fill="#b8edbd">Part trader. Part developer.</text>
+ <text x="57" y="269" font-size="22" fill="#d4e6da">Building software for better financial decisions.</text>
+ <path d="M56 319H764" stroke="#b9e0c9" stroke-opacity=".35"/>
+ <text x="56" y="349" font-size="15" font-weight="700" letter-spacing="2" fill="#d2f0dc">FOUNDER / EQ T</text>
+ <text x="763" y="349" text-anchor="end" font-size="15" font-weight="700" letter-spacing="2" fill="#d2f0dc">INDIA</text>
+</g>
+<g fill="none" stroke-width="2.5">
+ <circle cx="1049" cy="123" r="83" stroke="#a6e0b0" stroke-opacity=".85"/>
+ <circle cx="993" cy="218" r="83" stroke="#a6e0b0" stroke-opacity=".85"/>
+ <circle cx="1105" cy="218" r="83" stroke="#a6e0b0" stroke-opacity=".85"/>
+ <path d="M1049 166L1081 220H1017Z" fill="#c6f4c7" stroke="none"/>
+</g>
+<g font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="2" fill="#e0f5e6" text-anchor="middle">
+ <text x="1049" y="98">MARKETS</text><text x="965" y="243">DATA</text><text x="1133" y="243">CODE</text>
+</g>
+<path d="M848 319H1250" stroke="#b9e0c9" stroke-opacity=".35"/>
+<text x="1049" y="349" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" letter-spacing="3" fill="#d2f0dc">EVIDENCE → DECISIONS</text>
+</svg>
