@@ -4,109 +4,55 @@
 
 <br />
 
-[**Portfolio**](https://s-j.tech) &nbsp; / &nbsp; [**LinkedIn**](https://www.linkedin.com/in/1sj) &nbsp; / &nbsp; [**EQ T**](https://eq-t.com) &nbsp; / &nbsp; [**SARETY**](https://sarety.com)
+[**Portfolio**](https://s-j.tech) &nbsp; / &nbsp; [**LinkedIn**](https://www.linkedin.com/in/1sj) &nbsp; / &nbsp; [**EQ T**](https://eq-t.com) &nbsp; / &nbsp; [**SARETY**](https://sarety.com) &nbsp; / &nbsp; [**Unfogs**](https://unfogs.com)
 
 </div>
 
----
+## What I build
 
-## The work
+I work at the intersection of markets, data and software. My focus is evidence-grounded financial research, reliable data pipelines and reproducible quantitative tools.
 
-I build at the intersection of **markets, data and software**. I'm interested in the work behind an investment thesis, the evidence behind a model, and the engineering that makes both reproducible.
+Currently building [**EQ T**](https://eq-t.com), a financial intelligence platform for Indian markets. Alongside it, I work on independent open-source tools for developers and analysts.
 
-### Building EQ T
+## Start here
 
-[**EQ T**](https://eq-t.com) is an AI-native workspace being built for Indian traders and investors. My mission is to give every trader and investor the tools to work toward consistent profitability.
+Six projects you can clone, run and inspect using Python alone. Each has an example input, documented assumptions, automated tests and a visual report built from synthetic data.
 
-| INVEST | TRADE | INTELLIGENCE |
+| Project | What it solves | See the output |
 | :--- | :--- | :--- |
-| Understand businesses through filings, cash flows and valuation. | Test trading ideas against historical evidence, costs and risk. | Design research systems with verifiable sources and reproducible calculations. |
+| [Cashflow XIRR Audit](https://github.com/1samyak/cashflow-xirr-audit) | Finds multiple valid IRR candidates instead of hiding ambiguity. | [NPV curve: 10% and 20% roots](https://github.com/1samyak/cashflow-xirr-audit/blob/main/example-curve.svg) |
+| [CSV Join Audit](https://github.com/1samyak/csv-join-audit) | Predicts join size and catches duplicate-key fan-out before materializing a join. | [43 + 33 rows → 1,201 matches](https://github.com/1samyak/csv-join-audit/blob/main/example-preview.svg) |
+| [Fill Slippage Audit](https://github.com/1samyak/fill-slippage-audit) | Measures execution slippage using fresh, time-aligned quotes. | [6 of 9 fills matched](https://github.com/1samyak/fill-slippage-audit/blob/main/example-preview.svg) |
+| [OHLCV Integrity](https://github.com/1samyak/ohlcv-integrity) | Flags broken candle ranges, volumes, duplicates and timing gaps. | [6 findings across 3 streams](https://github.com/1samyak/ohlcv-integrity/blob/main/example-preview.svg) |
+| [Scenario DCF Checker](https://github.com/1samyak/scenario-dcf-checker) | Audits valuation assumptions, cash flows and invalid sensitivity cells. | [Synthetic valuation bridge](https://github.com/1samyak/scenario-dcf-checker/blob/main/example-preview.svg) |
+| [Walkforward Split](https://github.com/1samyak/walkforward-split) | Checks forward validation against actual feature and label availability. | [Three-fold leakage audit](https://github.com/1samyak/walkforward-split/blob/main/example-preview.svg) |
 
-[Explore EQ T and join the waitlist ↗](https://eq-t.com)
+### Try one
 
----
+```sh
+git clone https://github.com/1samyak/cashflow-xirr-audit.git
+cd cashflow-xirr-audit
+python xirr_audit.py example.csv --diagnostics --html report.html
+python -m unittest -v
+```
 
-## Open source
+Open `report.html` in your browser. No API key, cloud account, market data, or paid dependency is needed for the example. Requires Python 3.10+.
 
-Independent developer utilities, published under the MIT license with runnable examples and unit tests. Separate from EQ T's product code.
+## More open source
 
-<table>
-<tr>
-<td width="50%" valign="top">
+- **Data engineering:** [CSV Contract Checker](https://github.com/1samyak/csv-contract-checker), [File Hash Manifest](https://github.com/1samyak/file-hash-manifest)
+- **Machine learning:** [Population Drift](https://github.com/1samyak/population-drift), [Split Overlap Audit](https://github.com/1samyak/split-overlap-audit)
+- **Finance infrastructure:** [Ledger Invariants](https://github.com/1samyak/ledger-invariants), [Finhook Lab](https://github.com/1samyak/finhook-lab)
 
-### [CSV Join Audit ↗](https://github.com/1samyak/csv-join-audit)
+[Browse the public repositories ↗](https://github.com/1samyak?tab=repositories)
 
-Catch accidental data explosions before joining datasets. Estimates output size, checks key cardinality and generates an offline HTML diagnostic report.
-
-`Python` · `Data engineering`
-
-</td>
-<td width="50%" valign="top">
-
-### [Walkforward Split ↗](https://github.com/1samyak/walkforward-split)
-
-Inspect time-series splits against actual label and feature availability, with a visual timeline that exposes known timing violations.
-
-`Python` · `Machine learning`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### [CSV Contract Checker ↗](https://github.com/1samyak/csv-contract-checker)
-
-Validate datasets against explicit JSON contracts before an analysis or training run.
-
-`Python` · `Data quality`
-
-</td>
-<td width="50%" valign="top">
-
-### [Population Drift ↗](https://github.com/1samyak/population-drift)
-
-Compare reference and current datasets with transparent distribution-shift diagnostics.
-
-`Python` · `Model evaluation`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### [Online Statistics ↗](https://github.com/1samyak/online-statistics)
-
-Compute mergeable streaming means and variances without retaining the entire dataset.
-
-`Python` · `Algorithms`
-
-</td>
-<td width="50%" valign="top">
-
-### [File Hash Manifest ↗](https://github.com/1samyak/file-hash-manifest)
-
-Create and verify file-integrity manifests without a server or cloud service.
-
-`Python` · `Developer tools`
-
-</td>
-</tr>
-</table>
-
-[Browse all public repositories ↗](https://github.com/1samyak?tab=repositories)
-
----
+These are independently useful MIT-licensed utilities. EQ T's proprietary product code and data remain separate.
 
 ## Engineering stack
 
-**Research & ML**  
-`Python` · `RAG` · `Machine learning` · `Statistical analysis`
-
-**Product engineering**  
-`React` · `TypeScript` · `FastAPI` · `SQL` · `Cloudflare` · `Git`
-
-**Principles**  
-Validate assumptions. Make calculations reproducible. Show evidence. Measure risk.
+- **Research & ML:** Python, RAG, statistics, time-series evaluation
+- **Product engineering:** React, TypeScript, FastAPI, SQL, Cloudflare, Git
+- **Principles:** Validate assumptions, make calculations reproducible, and show the evidence.
 
 ---
 
